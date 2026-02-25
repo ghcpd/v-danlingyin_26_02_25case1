@@ -1,0 +1,40 @@
+{
+  "module": "logger.ts",
+  "exports": [
+    {
+      "name": "Logger",
+      "kind": "class",
+      "description": "Stateful logger with configurable level, prefix, timestamping, history storage, and filtering."
+    },
+    {
+      "name": "createLogger",
+      "kind": "function",
+      "description": "Factory helper that returns a Logger with defaults merged from a Partial<LoggerConfig>."
+    },
+    {
+      "name": "formatLogEntry",
+      "kind": "function",
+      "description": "Formats a LogEntry into a human-readable string containing ISO timestamp, optional prefix, and uppercase level."
+    },
+    {
+      "name": "LoggerConfig",
+      "kind": "interface",
+      "description": "Configuration contract for Logger: level, prefix, timestamps."
+    },
+    {
+      "name": "LogEntry",
+      "kind": "interface",
+      "description": "Structured log record with level, message, timestamp, and prefix."
+    },
+    {
+      "name": "LogLevel",
+      "kind": "type",
+      "description": "Discriminated union of supported severities: debug | info | warn | error."
+    },
+    {
+      "name": "LogFilter",
+      "kind": "type",
+      "description": "Predicate signature used by getHistory for filtering recorded entries."
+    }
+  ]
+}

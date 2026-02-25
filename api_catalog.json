@@ -1,0 +1,40 @@
+{
+  "module": "logger.ts",
+  "exports": [
+    {
+      "name": "LogLevel",
+      "kind": "type",
+      "description": "String literal union for log severity levels (debug, info, warn, error)."
+    },
+    {
+      "name": "LoggerConfig",
+      "kind": "interface",
+      "description": "Configuration object for Logger instances (level, prefix, timestamps)."
+    },
+    {
+      "name": "LogEntry",
+      "kind": "interface",
+      "description": "Defines the shape of a stored log entry (level, message, timestamp, prefix)."
+    },
+    {
+      "name": "LogFilter",
+      "kind": "type",
+      "description": "Function type used to filter log entries returned by getHistory."
+    },
+    {
+      "name": "Logger",
+      "kind": "class",
+      "description": "Main logging class providing methods to record and query log entries."
+    },
+    {
+      "name": "createLogger",
+      "kind": "function",
+      "description": "Factory helper that returns a new Logger instance with provided configuration."
+    },
+    {
+      "name": "formatLogEntry",
+      "kind": "function",
+      "description": "Utility to format a LogEntry into a human-readable string with timestamp."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "module": "logger",
+  "exports": [
+    {
+      "name": "LogLevel",
+      "kind": "type",
+      "description": "String literal union representing supported log levels: 'debug' | 'info' | 'warn' | 'error'."
+    },
+    {
+      "name": "LoggerConfig",
+      "kind": "interface",
+      "description": "Configuration contract for Logger/createLogger: level, prefix, and timestamps options."
+    },
+    {
+      "name": "LogEntry",
+      "kind": "interface",
+      "description": "Structured log record captured by Logger: level, message, timestamp, and prefix."
+    },
+    {
+      "name": "LogFilter",
+      "kind": "type",
+      "description": "Predicate function signature (entry: LogEntry) => boolean used to filter history."
+    },
+    {
+      "name": "Logger",
+      "kind": "class",
+      "description": "In-memory logger with level filtering, history storage, and helper methods (info/warn/error/debug)."
+    },
+    {
+      "name": "createLogger",
+      "kind": "function",
+      "description": "Factory function to instantiate a Logger with a partial LoggerConfig override."
+    },
+    {
+      "name": "formatLogEntry",
+      "kind": "function",
+      "description": "Formats a LogEntry into a human-readable string including ISO timestamp, optional prefix, and uppercased level."
+    }
+  ]
+}

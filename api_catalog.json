@@ -1,0 +1,40 @@
+{
+  "module": "logger",
+  "exports": [
+    {
+      "name": "LogLevel",
+      "kind": "type",
+      "description": "Union type for log severity levels: debug, info, warn, error"
+    },
+    {
+      "name": "LoggerConfig",
+      "kind": "interface",
+      "description": "Configuration object for logger instances with level, prefix, and timestamps options"
+    },
+    {
+      "name": "LogEntry",
+      "kind": "interface",
+      "description": "Structure of a logged message containing level, message, timestamp, and prefix"
+    },
+    {
+      "name": "LogFilter",
+      "kind": "type",
+      "description": "Function type for filtering log entries based on custom criteria"
+    },
+    {
+      "name": "Logger",
+      "kind": "class",
+      "description": "Main logging class with methods for recording, filtering, retrieving, and clearing log entries"
+    },
+    {
+      "name": "createLogger",
+      "kind": "function",
+      "description": "Factory function to create a pre-configured Logger instance with optional config"
+    },
+    {
+      "name": "formatLogEntry",
+      "kind": "function",
+      "description": "Formats a LogEntry as a human-readable string with ISO timestamp, prefix, level, and message"
+    }
+  ]
+}
